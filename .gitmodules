@@ -1,0 +1,63 @@
+[submodule "claude-skills"]
+	path = claude-skills
+	url = https://github.com/alirezarezvani/claude-skills
+[submodule "skills"]
+	path = skills
+	url = https://github.com/anthropics/skills
+[submodule "Claude-Skills"]
+	path = Claude-Skills
+	url = https://github.com/borghei/Claude-Skills
+[submodule "apple-design-skill"]
+	path = apple-design-skill
+	url = https://github.com/dickwu/apple-design-skill
+[submodule "tasteful-ui-skill"]
+	path = tasteful-ui-skill
+	url = https://github.com/DonkeyKing01/tasteful-ui-skill
+[submodule "ui-craft"]
+	path = ui-craft
+	url = https://github.com/educlopez/ui-craft
+[submodule "Figma-Context-MCP-Skill"]
+	path = Figma-Context-MCP-Skill
+	url = https://github.com/HowardTangOvO/Figma-Context-MCP-Skill
+[submodule "ux-discovery-interviewer-skill"]
+	path = ux-discovery-interviewer-skill
+	url = https://github.com/JacobLinCool/ux-discovery-interviewer-skill
+[submodule "kotlin-agent-skills"]
+	path = kotlin-agent-skills
+	url = https://github.com/Kotlin/kotlin-agent-skills
+[submodule "TypeScript-Maintainer-Skills"]
+	path = TypeScript-Maintainer-Skills
+	url = https://github.com/microsoft/TypeScript-Maintainer-Skills
+[submodule "rea"]
+	path = rea
+	url = https://github.com/morluto/rea
+[submodule "agent-ready"]
+	path = agent-ready
+	url = https://github.com/Owl-Listener/agent-ready
+[submodule "Figma-AI-Bridge"]
+	path = Figma-AI-Bridge
+	url = https://github.com/renfei-design/Figma-AI-Bridge
+[submodule "revolut-x-api"]
+	path = revolut-x-api
+	url = https://github.com/revolut-engineering/revolut-x-api
+[submodule "cc-skills-golang"]
+	path = cc-skills-golang
+	url = https://github.com/samber/cc-skills-golang
+[submodule "ui-ux-agent-skill-system"]
+	path = ui-ux-agent-skill-system
+	url = https://github.com/sergekostenchuk/ui-ux-agent-skill-system
+[submodule "mastering-typescript-skill"]
+	path = mastering-typescript-skill
+	url = https://github.com/SpillwaveSolutions/mastering-typescript-skill
+[submodule "open-design-skill"]
+	path = open-design-skill
+	url = https://github.com/sugarforever/open-design-skill
+[submodule "superdesign-skill"]
+	path = superdesign-skill
+	url = https://github.com/superdesigndev/superdesign-skill
+[submodule "agent-skills"]
+	path = agent-skills
+	url = https://github.com/uxuiprinciples/agent-skills
+[submodule "agents"]
+	path = agents
+	url = https://github.com/wshobson/agents
