@@ -61,3 +61,6 @@
 [submodule "agents"]
 	path = agents
 	url = https://github.com/wshobson/agents
+[submodule "skills-for-humanity"]
+	path = skills-for-humanity
+	url = https://github.com/human-avatar/skills-for-humanity
